@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IELTS Listening</title>
+  <meta name="description" content="Тренажёр IELTS Listening: свои тесты, таймер, проверка и разбор ошибок.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f54d8'/%3E%3Cpath d='M9 18v-2a7 7 0 0 1 14 0v2' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3Crect x='7' y='17' width='5' height='8' rx='2' fill='white'/%3E%3Crect x='20' y='17' width='5' height='8' rx='2' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/app.css">
+  <script>
+    try {
+      var t = localStorage.getItem('ielts:theme');
+      t = t ? JSON.parse(t) : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = t;
+    } catch (e) { document.documentElement.dataset.theme = 'light'; }
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

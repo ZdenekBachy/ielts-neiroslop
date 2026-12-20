@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sample-01",
+    "title": "Sample Test 1 — Riverside",
+    "description": "Демо со всеми типами заданий: форма, таблица, matching, choose two, MCQ, flow-chart, notes. Есть транскрипты.",
+    "tags": ["пример", "все типы заданий"]
+  },
+  {
+    "id": "sample-sheet",
+    "title": "Бланк ответов — пример",
+    "description": "Режим «только ключ»: вопросы у вас в PDF или на бумаге, сюда — аудио и 40 ответов.",
+    "tags": ["пример", "бланк"]
+  }
+]

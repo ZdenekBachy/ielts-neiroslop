@@ -1,0 +1,207 @@
+{
+  "id": "sample-01",
+  "title": "Sample Test 1 — Riverside",
+  "audio": null,
+  "parts": [
+    {
+      "title": "Part 1",
+      "subtitle": "Questions 1–10",
+      "audioStart": 0,
+      "groups": [
+        {
+          "type": "gap",
+          "instructions": "Complete the form below. Write **ONE WORD AND/OR A NUMBER** for each answer.",
+          "title": "Riverside Bike Hire — Booking Form",
+          "content": [
+            "- Customer name: Laura {{1}}",
+            "- Phone number: 07781 {{2}}",
+            "- Date of hire: Saturday {{3}} June",
+            "- Number of bikes: {{4}}",
+            "- Pick-up point: next to the {{5}} in Market Street",
+            "- Helmet size for child: {{6}}"
+          ]
+        },
+        {
+          "type": "table",
+          "instructions": "Complete the table below. Write **ONE WORD AND/OR A NUMBER** for each answer.",
+          "rows": [
+            ["Option", "Price per day", "Notes"],
+            ["Standard bike", "£12", "comes with a {{7}}"],
+            ["Electric bike", "£{{8}}", "battery lasts about 60 km"],
+            ["Tandem", "£20", "must be booked {{9}} days in advance"],
+            ["Child seat", "£5", "for children under {{10}} kg"]
+          ]
+        }
+      ],
+      "transcript": "DANIEL: Good morning, Riverside Bike Hire, Daniel speaking.\nLAURA: Hello, I'd like to book some bikes, please.\nDANIEL: Of course. Can I take your name?\nLAURA: It's Laura Pennington. That's P-E-N-N-I-N-G-T-O-N.\nDANIEL: And a contact number?\nLAURA: 07781 542190.\nDANIEL: 542190, lovely. When would you like the bikes?\nLAURA: I first thought Sunday the fifteenth of June, but Saturday is better for us, so Saturday the fourteenth.\nDANIEL: And how many bikes?\nLAURA: There are four of us, but my youngest will go in a child seat, so three bikes.\nDANIEL: Fine. You'll collect them from our pick-up point in Market Street. We used to be next to the bank, but we moved last year, so now we're right next to the library.\nLAURA: Great. Do you provide helmets?\nDANIEL: Yes, free of charge. What size for your daughter? We have extra small and small.\nLAURA: She's five and quite tall, so small, I think.\nDANIEL: Small it is. Now, the options. A standard bike is twelve pounds a day, and that comes with a lock, which you'll need if you stop anywhere in town.\nLAURA: And the electric ones?\nDANIEL: Those are twenty-eight pounds a day. Some people remember twenty-five, but the price went up this spring. The battery lasts about sixty kilometres.\nLAURA: What about a tandem? My husband likes the idea.\nDANIEL: The tandem is twenty pounds, but we only have one, so it must be booked two days in advance.\nLAURA: And the child seat?\nDANIEL: Five pounds, and it's suitable for children under twenty-two kilos."
+    },
+    {
+      "title": "Part 2",
+      "subtitle": "Questions 11–20",
+      "groups": [
+        {
+          "type": "matching",
+          "instructions": "What can visitors find at each location in the garden? Choose **SIX** answers from the box and write the correct letter, **A–H**.",
+          "title": "Greenway Community Garden",
+          "optionsTitle": "Features",
+          "options": {
+            "A": "herb beds",
+            "B": "beehives",
+            "C": "compost area",
+            "D": "children's play area",
+            "E": "greenhouse",
+            "F": "wildlife pond",
+            "G": "tool shed",
+            "H": "outdoor café"
+          },
+          "questions": [
+            { "n": 11, "text": "North gate" },
+            { "n": 12, "text": "Old orchard" },
+            { "n": 13, "text": "Behind the main building" },
+            { "n": 14, "text": "Beside the river path" },
+            { "n": 15, "text": "East corner" },
+            { "n": 16, "text": "Central lawn" }
+          ]
+        },
+        {
+          "type": "multi",
+          "instructions": "Choose **TWO** letters, **A–E**.",
+          "n": [17, 18],
+          "text": "Which **TWO** tasks does the speaker ask new volunteers to help with?",
+          "options": {
+            "A": "watering plants in summer",
+            "B": "leading school visits",
+            "C": "selling produce at the market",
+            "D": "repairing fences",
+            "E": "writing the monthly newsletter"
+          }
+        },
+        {
+          "type": "multi",
+          "instructions": "Choose **TWO** letters, **A–E**.",
+          "n": [19, 20],
+          "text": "Which **TWO** things are visitors **NOT** allowed to do?",
+          "options": {
+            "A": "bring dogs",
+            "B": "pick fruit",
+            "C": "take photographs",
+            "D": "have picnics",
+            "E": "ride bicycles"
+          }
+        }
+      ],
+      "transcript": "GUIDE: Welcome to Greenway Community Garden. Let me give you a quick tour before you explore.\nGUIDE: As you come in through the north gate, the first thing you'll see is the tool shed, where you can borrow gloves and spades. People often expect the children's play area there, but that's being rebuilt on the other side of the site next year.\nGUIDE: In the old orchard we keep our beehives, so please walk quietly there. Behind the main building is the greenhouse, which is heated in winter.\nGUIDE: Beside the river path we've dug a wildlife pond, and you may see frogs in spring. In the east corner is the compost area, well away from where people sit. We had hoped to open an outdoor café, but that plan is on hold for now. And around the central lawn you'll find the herb beds, which smell wonderful in July.\nGUIDE: Now, volunteers. Watering is done by an automatic system these days, and fences are handled by a contractor. Our staff sell the produce at the market. What we really need is people to lead school visits, and someone to write the monthly newsletter.\nGUIDE: Finally, a few rules. Dogs are welcome on a lead, and you're free to take photographs. Picnics on the lawn are fine too. But please don't pick fruit from the trees, and there's no cycling inside the garden — leave bikes at the racks by the gate."
+    },
+    {
+      "title": "Part 3",
+      "subtitle": "Questions 21–30",
+      "groups": [
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct letter, **A**, **B** or **C**.",
+          "title": "Research project on noise and sleep",
+          "questions": [
+            { "n": 21, "text": "Why did Maya and Tom choose this topic?", "options": { "A": "Their tutor suggested it.", "B": "They both live near busy roads.", "C": "Very little research exists on it." } },
+            { "n": 22, "text": "What problem did they have with the first articles they found?", "options": { "A": "They were too technical.", "B": "They were out of date.", "C": "They focused on other countries." } },
+            { "n": 23, "text": "Tom thinks the sample should include", "options": { "A": "at least fifty people.", "B": "about one hundred people.", "C": "as many people as possible." } },
+            { "n": 24, "text": "They agree that the most difficult part will be", "options": { "A": "finding participants.", "B": "analysing the data.", "C": "writing the conclusion." } },
+            { "n": 25, "text": "The final report must be submitted", "options": { "A": "by email.", "B": "on paper.", "C": "through the university website." } }
+          ]
+        },
+        {
+          "type": "gap",
+          "style": "flow",
+          "instructions": "Complete the flow-chart. Choose **FIVE** answers from the box and write the correct letter, **A–H**.",
+          "title": "Survey procedure",
+          "options": {
+            "A": "pilot test",
+            "B": "consent forms",
+            "C": "supervisor",
+            "D": "local residents",
+            "E": "sound meters",
+            "F": "online questionnaire",
+            "G": "interviews",
+            "H": "spreadsheet"
+          },
+          "content": [
+            "Design a short {{26}}",
+            "Run a {{27}} with ten classmates",
+            "Ask the {{28}} to approve the final version",
+            "Collect {{29}} from all participants",
+            "Record night-time noise levels using {{30}}"
+          ]
+        }
+      ],
+      "transcript": "TOM: So, Maya, shall we go over the plan for our project?\nMAYA: Sure. I still think it was the right topic. Our tutor gave us a list, but in the end we picked it because we both live next to busy roads and know how hard it is to sleep.\nTOM: True. Though there's actually quite a lot of research out there.\nMAYA: Yes, but the first articles we found were from the nineteen-nineties. Not too technical, just very old.\nTOM: Right. About the sample — I don't think we need a hundred people. As long as we get at least fifty, the results should be meaningful.\nMAYA: Agreed. Honestly, getting enough people to take part will be the hardest thing. The analysis is just a spreadsheet.\nTOM: And the conclusion will write itself. Oh, and the report doesn't go by email this time — we upload it through the university website.\nMAYA: Good. So the procedure: first we design a short online questionnaire. We said no interviews, they take too long.\nTOM: Then we run a pilot test with ten classmates to check the questions make sense.\nMAYA: After that our supervisor has to approve the final version.\nTOM: Then, before anyone takes part, we collect consent forms from all participants.\nMAYA: And finally we record night-time noise levels with the sound meters from the lab."
+    },
+    {
+      "title": "Part 4",
+      "subtitle": "Questions 31–40",
+      "groups": [
+        {
+          "type": "gap",
+          "instructions": "Complete the notes below. Write **ONE WORD ONLY** for each answer.",
+          "title": "Noise in the Ocean",
+          "content": [
+            "## Sources of noise",
+            "- Commercial {{31}} produces constant low-frequency sound",
+            "- Seismic surveys are used to search for {{32}}",
+            "- Construction of offshore wind {{33}}",
+            "## Effects on marine animals",
+            "- Whales may change their {{34}} to be heard",
+            "- Some fish lose the ability to find {{35}}",
+            "- Long-term stress can weaken the {{36}} system",
+            "- Coral larvae use sound to locate a {{37}}",
+            "## Possible solutions",
+            "- Reduce ship {{38}} in sensitive areas",
+            "- Use bubble {{39}} around construction sites",
+            "- Create quiet {{40}} in marine protected areas"
+          ]
+        }
+      ],
+      "transcript": "LECTURER: Today I want to talk about a form of pollution we rarely think about: noise in the ocean.\nLECTURER: The biggest source is commercial shipping. Large vessels produce constant low-frequency sound that travels hundreds of kilometres. Then there are seismic surveys, which companies use to search for oil beneath the sea floor. And more recently, the construction of offshore wind farms, where piles are hammered into the seabed.\nLECTURER: What are the effects? Whales communicate over long distances, and in noisy areas they have been recorded changing their songs, making them louder or simpler, in order to be heard. Some fish lose the ability to find food, because they rely on hearing the movements of prey. Long-term stress from noise can also weaken the immune system, making animals more vulnerable to disease. And fascinatingly, young coral larvae use sound to locate a reef where they can settle; noise can confuse them.\nLECTURER: So what can be done? The simplest measure is to reduce ship speed in sensitive areas, since slower ships are much quieter. Around construction sites, engineers can use bubble curtains, which absorb much of the sound. And finally, governments can create quiet zones in marine protected areas, where noisy activities are limited."
+    }
+  ],
+  "answers": {
+    "1": "Pennington",
+    "2": "542190",
+    "3": "14/14th/fourteenth",
+    "4": "3",
+    "5": "library",
+    "6": "small",
+    "7": "lock",
+    "8": "28",
+    "9": "2",
+    "10": "22",
+    "11": "G",
+    "12": "B",
+    "13": "E",
+    "14": "F",
+    "15": "C",
+    "16": "A",
+    "17": "B",
+    "18": "E",
+    "19": "B",
+    "20": "E",
+    "21": "B",
+    "22": "B",
+    "23": "A",
+    "24": "A",
+    "25": "C",
+    "26": "F",
+    "27": "A",
+    "28": "C",
+    "29": "B",
+    "30": "E",
+    "31": "shipping",
+    "32": "oil",
+    "33": "farms",
+    "34": "songs",
+    "35": "food",
+    "36": "immune",
+    "37": "reef",
+    "38": "speed",
+    "39": "curtains",
+    "40": "zones"
+  }
+}
